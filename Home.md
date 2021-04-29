@@ -1,3 +1,3 @@
 Welcome to the EventBite wiki!
 
-[MVP Link](https://github.com/Abir-Al-Mahamud/EventBite.wiki.git)
+[MV Link](MVP List)
