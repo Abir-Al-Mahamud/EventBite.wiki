@@ -1,5 +1,5 @@
 # MVP List
-EventBite is a clone of Eventbrite - a website that lists out events going on around the world of different categories. These events can be liked, followed, purchased (tickets), shared.
+EventBite is a clone of Eventbrite - a website that lists out events going on around the world of different categories. These events can be liked, followed, purchased (tickets), and shared.
 
 # 1. Hosting on Heroku (0.5 days)
 
