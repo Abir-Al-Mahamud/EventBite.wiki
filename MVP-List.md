@@ -11,12 +11,12 @@ EventBite is a clone of Eventbrite - a website that lists out events going on ar
 * Can still browse around without an account
 * Require login to buy tickets for an event
 
-## 3. Creating Events
+## 3. Creating Events (1 day)
 * Users only can create events and can also share the link to the event
 * Event creation will have a plethora of text boxes and dropdowns for the event details
 * Users events show page
 
-## 4. Events (2 days)
+## 4. Events (1 days)
 * Logged in users can purchase tickets for events
 * Give users the ability to filter out events based on location, category, interests, etc.
 * Can follow or like events.
