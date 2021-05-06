@@ -4,7 +4,7 @@
 > * `SessionForm`
 * `/events`
 > * `EventIndex`
-> > *``EventIndexItem
+> > *`EventIndexItem`
 * `/users`
 > *`LikesComponent`
 > * `UsersIndex`
