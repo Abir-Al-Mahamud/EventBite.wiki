@@ -1,5 +1,6 @@
 {
     entities {
+
         users: {
             5: {
                 id: 5,
@@ -21,7 +22,7 @@
             },
         },
 
-        interests: {
+       interests: {
             4: {
                 id: 4,
                 genre: "Religion",
