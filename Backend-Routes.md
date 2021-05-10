@@ -3,7 +3,7 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 **`users`**
-* `GET /api/events/author_id` - returns the page of the author of the event
+* `GET /api/events/author_id` - returns the page of the author of the event, which includes a follow button as well as all of their current events as well as past events
 * `POST /api/users/:id` signs up a new user and assigned. him as the current user
 
 
