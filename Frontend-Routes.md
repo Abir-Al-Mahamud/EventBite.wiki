@@ -5,12 +5,15 @@
 * `/events`
 > * `EventIndex`
 > > *`EventIndexItem`
-* `/users`
+* `/eventshow`
 > *`LikesComponent`
 > * `UsersIndex`
 * `/registration`
-> * `RegistrationForm`
 > * `RegistrationIndex`
 * `/category`
 > * `CategoryIndex`
-
+* `/current_registrations`
+> * `CurrentRegistrationIndex`
+* `/create_event`
+> * `CreateForm`
+* `/signup_route`
