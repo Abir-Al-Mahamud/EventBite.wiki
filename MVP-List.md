@@ -22,7 +22,7 @@ EventBite is a clone of Eventbrite - a website that lists out events going on ar
 * Can follow or like events.
 * Events show page and event index
 
-## 5. Registration and follows (1 day)
+## 5. Like and follows (1 day)
 * To like and follow an event, the user must be logged in
 * Each event will have a number of people going or interested (maybe going).
 * Show page of registered events and followed events.
