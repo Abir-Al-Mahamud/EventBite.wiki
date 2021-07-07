@@ -11,8 +11,6 @@
 * `/registration`
 > * `RegistrationIndex`
 * `/category`
-> * `CategoryIndex`
-* `/current_registrations`
 > * `CurrentRegistrationIndex`
 * `/create_event`
 > * `CreateForm`
