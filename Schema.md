@@ -41,7 +41,7 @@
 * index on `author_id`
 * index on `category_id`
 
-## `registration`
+## `likes`
 | column name  | data type  | details |
 |---|---|---|
 | id  | integer  | not null, primary key  |
@@ -53,28 +53,6 @@
 * `buyer_id` references `users`
 * `event_id` references `users`
 
-## `categories`
-| column name  | data type  | details  |
-|---|---|---|
-| id  | integer  | not null, primary key  |
-| title | string  | not null  |
-| description  | text  |   |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
-* index on `title`
-
-## `bookmark_events`
-| column name  | data type  | details  |
-|---|---|---|
-| id  | integer  | not null, primary key  |
-| bookmarker_id  | integer  | not null, indexed, foreign key  |
-| bookmarked_event_id | integer | not null, indexed, foreign key|
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
-* index on `[:bookmarker_id, :bookmarked_event_id]`
-* index on `bookmarked_event_id`
-* `bookmarker_id` references `users`
-* `bookmarked_event_id` reference `events`
 
 #Bonuses
 
