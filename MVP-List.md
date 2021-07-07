@@ -22,23 +22,19 @@ EventBite is a clone of Eventbrite - a website that lists out events going on ar
 * Can follow or like events.
 * Events show page and event index
 
-## 5. Like and follows (1 day)
+## 5. Like (1 day)
 * To like and follow an event, the user must be logged in
 * Each event will have a number of people going or interested (maybe going).
 * Show page of registered events and followed events.
 * Gives users the ability to follow certain events.
 
-## 6. Category tabs (1 day)
-* Logged in users will have a recommended events section
-* All categories will have individual tabs
-* Events will be based on the user's location
 
-## 7. Search (2 days)
+## 6. Search (2 days)
 * Users can search for specific events by name, category or city.
 * Search suggestions
 * Search history
 * Clicking enter will take you to the event that is highlighted in the search dropdown.
 
-## 8. Production README (0.5 days)
+## 7. Production README (0.5 days)
 
 # Bonus
